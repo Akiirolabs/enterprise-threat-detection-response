@@ -1,0 +1,16 @@
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Local data / exports
+data/exports/
+logs/
+

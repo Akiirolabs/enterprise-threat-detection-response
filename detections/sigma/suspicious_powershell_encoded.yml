@@ -1,0 +1,23 @@
+title: Suspicious PowerShell Encoded Command
+id: 7b2a2cde-1b0e-4d66-9b90-ps-encoded-0001
+status: experimental
+description: Detects PowerShell usage with encoded commands often used in phishing execution chains.
+author: Brian Bovell
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  selection:
+    process.name|contains:
+      - powershell
+    process.command_line|contains:
+      - "-enc"
+      - "-encodedcommand"
+  condition: selection
+level: high
+tags:
+  - attack.execution
+  - attack.t1059.001
+falsepositives:
+  - Admin automation scripts using encoded commands
+

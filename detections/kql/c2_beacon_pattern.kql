@@ -1,0 +1,2 @@
+event.action : "c2_beacon" and network.interval_seconds >= 300 and network.bytes_out <= 2000
+

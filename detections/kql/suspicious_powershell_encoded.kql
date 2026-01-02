@@ -1,0 +1,2 @@
+event.action : "powershell_suspicious" and process.name : "powershell.exe" and process.command_line : ("-enc" or "-encodedcommand")
+
